@@ -1,1 +1,1 @@
-Welcome to the kafhe wiki!
+Acceso a la aplicación: http://www.kafhe.com/
